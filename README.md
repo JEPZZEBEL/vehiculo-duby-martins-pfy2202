@@ -1,70 +1,60 @@
-# Getting Started with Create React App
+# 🚗 Automotora Martins
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Proyecto desarrollado  **Desarrollo Frontend II (PFY2202)**.  
+El sistema corresponde a un sitio web de venta de vehículos que permite gestionar un inventario, registrar nuevos vehículos, aplicar filtros y marcar vehículos como “posibles compras”.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 📘 Descripción general
 
-### `npm start`
+Automotora Martins es una aplicación web creada con **React** y estilizada con **Tailwind CSS**, que permite:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Ver un listado de vehículos disponibles en inventario.  
+- Filtrar vehículos por **marca**, **año** o **precio máximo**.  
+- Agregar nuevos vehículos mediante un formulario.  
+- Ver los detalles de cada vehículo individual.  
+- Marcar y desmarcar vehículos como **posibles compras**.  
+- Mantener el estado global del sistema con **Context API**.  
+- Navegar entre distintas páginas con **React Router DOM**.  
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🧠 Funcionalidades principales
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+| Módulo | Descripción |
+|--------|--------------|
+| **Inicio** | Presenta la automotora y navegación principal. |
+| **Quiénes somos** | Información general de la empresa. |
+| **Contacto** | Datos de contacto y ubicación. |
+| **Ingresar vehículo** | Formulario para registrar un nuevo vehículo. |
+| **Listar vehículos** | Tabla con filtros dinámicos (marca, año, precio). |
+| **Detalle de vehículo** | Vista con información individual y botón “Marcar como posible compra”. |
+| **Posible compra** | Lista de vehículos seleccionados por el usuario con opción de desmarcar. |
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🧩 Tecnologías utilizadas
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- ⚛️ **React 18.2.0** — Framework principal del proyecto.  
+- 🌐 **React Router DOM 6.30.1** — Manejo de rutas y navegación.  
+- 🎨 **Tailwind CSS 3.4.18** — Estilos CSS con diseño responsive y moderno.  
+- 🧠 **Context API** — Manejo global de estado para inventario y lista de deseos.  
+- ⚙️ **Create React App (CRA 5.0.1)** — Configuración base del entorno React.  
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-### `npm run eject`
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Ingresa al directorio:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+cd automotora-martins
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Instala las dependencias:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+npm install
 
-## Learn More
+Ejecuta la aplicación:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+npm start
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Abre en tu navegador:
 
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+http://localhost:3000
